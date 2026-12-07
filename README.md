@@ -24,6 +24,6 @@ One of my learning experiences in cybersecurity has been participating in the Na
 I'm still learning and improving, but I'm proud of the progress I've made and the experience I've gained along the way.
 
 📊 My NCL Score Reports
-Individual Game: (https://cyberskyline.com/world/6a1729e7d4551af5a8772a54/report/6a1729e7d4551af5a8772a56)
-Team Game: (https://cyberskyline.com/world/6a1729e7d4551af5a8772a55/report/6a1729e7d4551af5a8772a57)
+Individual Game: cyberskyline.com/report/LW5314F3C1BF
+Team Game: cyberskyline.com/report/RHTLCL9R81DX
 These reports reflect my participation, performance, and continued growth as an aspiring cybersecurity professional.
